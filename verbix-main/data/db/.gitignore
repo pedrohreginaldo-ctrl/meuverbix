@@ -1,0 +1,134 @@
+# ====================
+# Python
+# ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# ====================
+# Testing & Coverage
+# ====================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.nox/
+.tox/
+
+# ====================
+# Type checking & Linting
+# ====================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+
+# ====================
+# IDE & Editors
+# ====================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# ====================
+# OS Files
+# ====================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ====================
+# Environment & Secrets
+# ====================
+.env
+.env.local
+*.pem
+*.key
+
+# ====================
+# LangGraph
+# ====================
+.langgraph/
+.langgraph_api/
+
+# ====================
+# Playwright
+# ====================
+playwright-report/
+playwright/.cache/
+test-results/
+
+# ====================
+# Database
+# ====================
+data/db/*.db
+data/db/*.db-journal
+data/db/*.db-shm
+data/db/*.db-wal
+*.sqlite
+*.sqlite3
+
+# ====================
+# Generated / Temp Files
+# ====================
+temp_rendered.html
+output_reserva.pdf
+*.tmp
+*.temp
+*.log
+logs/
+
+# Price table temp outputs (pattern: price_table_*.png)
+price_table_*.png
+
+# ====================
+# Test fixtures & webhooks
+# ====================
+tests/webhooks/
+
+# ====================
+# Jupyter Notebooks
+# ====================
+.ipynb_checkpoints/
+*.ipynb
+
+# ====================
+# Misc
+# ====================
+*.bak
+*.backup
+*.orig
+
+# Local scratch/notes
+scratch/
+notes/
+TODO.md

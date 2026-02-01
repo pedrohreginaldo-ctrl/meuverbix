@@ -1,0 +1,763 @@
+{
+    "iPhone 8 Plus": {
+      "64GB": {
+        "trade_in_price": 300,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 200,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "256GB": {
+        "trade_in_price": 400,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 200,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      }
+    },
+    "iPhone X": {
+      "64GB": {
+        "trade_in_price": 350,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 200,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "256GB": {
+        "trade_in_price": 400,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 200,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      }
+    },
+    "iPhone Xr": {
+      "64GB": {
+        "trade_in_price": 400,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 200,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "128GB": {
+        "trade_in_price": 500,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 200,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      }
+    },
+    "iPhone Xs": {
+      "64GB": {
+        "trade_in_price": 400,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 300,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "256GB": {
+        "trade_in_price": 500,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 300,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      }
+    },
+    "iPhone Xs Max": {
+      "64GB": {
+        "trade_in_price": 400,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 300,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "256GB": {
+        "trade_in_price": 500,
+        "deductions": {
+          "low_wear_signs": 100,
+          "mild_wear_signs": 250,
+          "battery_under_85": 100,
+          "screen": 300,
+          "back": 150,
+          "face_id": 200,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      }
+    },
+    "iPhone 11": {
+      "64GB": {
+        "trade_in_price": 955,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 300,
+          "back": 150,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "128GB": {
+        "trade_in_price": 1199,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 300,
+          "back": 150,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      },
+      "256GB": {
+        "trade_in_price": 1240,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 300,
+          "back": 150,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 300
+        }
+      }
+    },
+    "iPhone 11 Pro": {
+      "64GB": {
+        "trade_in_price": 790,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 150,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 400
+        }
+      },
+      "256GB": {
+        "trade_in_price": 890,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 150,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 400
+        }
+      }
+    },
+    "iPhone 11 Pro Max": {
+      "64GB": {
+        "trade_in_price": 890,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 200,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 400
+        }
+      },
+      "256GB": {
+        "trade_in_price": 990,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 300,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 200,
+          "face_id": 350,
+          "charge_dock": 150,
+          "camera": 400
+        }
+      }
+    },
+    "iPhone 12": {
+      "64GB": {
+        "trade_in_price": 1040,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 200,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 500
+        }
+      },
+      "128GB": {
+        "trade_in_price": 1240,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 200,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 500
+        }
+      },
+      "256GB": {
+        "trade_in_price": 1740,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 200,
+          "screen": 350,
+          "back": 200,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 500
+        }
+      }
+    },
+    "iPhone 12 Pro": {
+      "128GB": {
+        "trade_in_price": 1440,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 250,
+          "screen": 350,
+          "back": 300,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 600
+        }
+      },
+      "256GB": {
+        "trade_in_price": 1670,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 250,
+          "screen": 350,
+          "back": 300,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 600
+        }
+      }
+    },
+    "iPhone 12 Pro Max": {
+      "128GB": {
+        "trade_in_price": 1970,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 250,
+          "screen": 500,
+          "back": 300,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 600
+        }
+      },
+      "256GB": {
+        "trade_in_price": 2199,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 350,
+          "battery_under_85": 250,
+          "screen": 500,
+          "back": 300,
+          "face_id": 450,
+          "charge_dock": 200,
+          "camera": 600
+        }
+      }
+    },
+    "iPhone 13": {
+      "128GB": {
+        "trade_in_price": 1740,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 400,
+          "battery_under_85": 250,
+          "screen": 350,
+          "back": 300,
+          "face_id": 450,
+          "charge_dock": 250,
+          "camera": 600
+        }
+      },
+      "256GB": {
+        "trade_in_price": 1840,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 400,
+          "battery_under_85": 250,
+          "screen": 350,
+          "back": 300,
+          "face_id": 450,
+          "charge_dock": 250,
+          "camera": 600
+        }
+      }
+    },
+    "iPhone 13 Pro": {
+      "128GB": {
+        "trade_in_price": 2304,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 400,
+          "battery_under_85": 250,
+          "screen": 400,
+          "back": 300,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 650
+        }
+      },
+      "256GB": {
+        "trade_in_price": 2445,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 400,
+          "battery_under_85": 250,
+          "screen": 400,
+          "back": 350,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 650
+        }
+      },
+      "512GB": {
+        "trade_in_price": 2540,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 450,
+          "battery_under_85": 250,
+          "screen": 400,
+          "back": 350,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 650
+        }
+      }
+    },
+    "iPhone 13 Pro Max": {
+      "128GB": {
+        "trade_in_price": 2645,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 450,
+          "battery_under_85": 350,
+          "screen": 900,
+          "back": 400,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 650
+        }
+      },
+      "256GB": {
+        "trade_in_price": 2940,
+        "deductions": {
+          "low_wear_signs": 150,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 900,
+          "back": 400,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 650
+        }
+      }
+    },
+    "iPhone 14": {
+      "128GB": {
+        "trade_in_price": 2004,
+        "deductions": {
+          "low_wear_signs": 200,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 500,
+          "back": 450,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 750
+        }
+      },
+      "256GB": {
+        "trade_in_price": 2170,
+        "deductions": {
+          "low_wear_signs": 200,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 500,
+          "back": 450,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 750
+        }
+      },
+      "512GB": {
+        "trade_in_price": 2340,
+        "deductions": {
+          "low_wear_signs": 200,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 500,
+          "back": 450,
+          "face_id": 600,
+          "charge_dock": 250,
+          "camera": 750
+        }
+      }
+    },
+    "iPhone 14 Pro": {
+      "128GB": {
+        "trade_in_price": 2829,
+        "deductions": {
+          "low_wear_signs": 250,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 700,
+          "back": 450,
+          "face_id": 750,
+          "charge_dock": 300,
+          "camera": 950
+        }
+      },
+      "256GB": {
+        "trade_in_price": 2970,
+        "deductions": {
+          "low_wear_signs": 250,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 700,
+          "back": 450,
+          "face_id": 750,
+          "charge_dock": 300,
+          "camera": 950
+        }
+      },
+      "512GB": {
+        "trade_in_price": 3140,
+        "deductions": {
+          "low_wear_signs": 250,
+          "mild_wear_signs": 500,
+          "battery_under_85": 350,
+          "screen": 700,
+          "back": 450,
+          "face_id": 750,
+          "charge_dock": 300,
+          "camera": 950
+        }
+      }
+    },
+    "iPhone 14 Pro Max": {
+      "128GB": {
+        "trade_in_price": 3245,
+        "deductions": {
+          "low_wear_signs": 250,
+          "mild_wear_signs": 500,
+          "battery_under_85": 450,
+          "screen": 1400,
+          "back": 450,
+          "face_id": 750,
+          "charge_dock": 300,
+          "camera": 950
+        }
+      },
+      "256GB": {
+        "trade_in_price": 3470,
+        "deductions": {
+          "low_wear_signs": 250,
+          "mild_wear_signs": 500,
+          "battery_under_85": 450,
+          "screen": 1400,
+          "back": 450,
+          "face_id": 750,
+          "charge_dock": 300,
+          "camera": 950
+        }
+      },
+      "512GB": {
+        "trade_in_price": 3540,
+        "deductions": {
+          "low_wear_signs": 400,
+          "mild_wear_signs": 600,
+          "battery_under_85": 450,
+          "screen": 1400,
+          "back": 450,
+          "face_id": 1000,
+          "charge_dock": 300,
+          "camera": 950
+        }
+      }
+    },
+    "iPhone 15": {
+      "128GB": {
+        "trade_in_price": 2745,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 450,
+          "screen": 700,
+          "back": 500,
+          "face_id": 1000,
+          "charge_dock": 600,
+          "camera": 1500
+        }
+      },
+      "256GB": {
+        "trade_in_price": 3020,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 450,
+          "screen": 700,
+          "back": 500,
+          "face_id": 1000,
+          "charge_dock": 600,
+          "camera": 1500
+        }
+      }
+    },
+    "iPhone 15 Pro": {
+      "128GB": {
+        "trade_in_price": 3570,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 600,
+          "screen": 1400,
+          "back": 500,
+          "face_id": 1000,
+          "charge_dock": 600,
+          "camera": 1500
+        }
+      },
+      "256GB": {
+        "trade_in_price": 3770,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 600,
+          "screen": 1400,
+          "back": 500,
+          "face_id": 1000,
+          "charge_dock": 600,
+          "camera": 1500
+        }
+      }
+    },
+    "iPhone 15 Pro Max": {
+      "256GB": {
+        "trade_in_price": 4229,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 600,
+          "screen": 2800,
+          "back": 500,
+          "face_id": 1000,
+          "charge_dock": 600,
+          "camera": 1500
+        }
+      }
+    },
+    "iPhone 16": {
+      "128GB": {
+        "trade_in_price": 2940,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 2800,
+          "back": 550,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "256GB": {
+        "trade_in_price": 3140,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 2800,
+          "back": 550,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "512GB": {
+        "trade_in_price": 3240,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 2800,
+          "back": 550,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      }
+    },
+    "iPhone 16 Pro": {
+      "128GB": {
+        "trade_in_price": 4340,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 3500,
+          "back": 600,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "256GB": {
+        "trade_in_price": 4640,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 3500,
+          "back": 600,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "512GB": {
+        "trade_in_price": 4740,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 3500,
+          "back": 600,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "1024GB": {
+        "trade_in_price": 4840,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 3500,
+          "back": 600,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      }
+    },
+    "iPhone 16 Pro Max": {
+      "256GB": {
+        "trade_in_price": 5340,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 4000,
+          "back": 700,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "512GB": {
+        "trade_in_price": 5540,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 4000,
+          "back": 700,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      },
+      "1024GB": {
+        "trade_in_price": 5740,
+        "deductions": {
+          "low_wear_signs": 300,
+          "mild_wear_signs": 600,
+          "battery_under_85": 800,
+          "screen": 4000,
+          "back": 700,
+          "face_id": 1200,
+          "charge_dock": 800,
+          "camera": 2200
+        }
+      }
+    }
+  }

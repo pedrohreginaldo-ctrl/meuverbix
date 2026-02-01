@@ -1,0 +1,464 @@
+[
+  {
+    "model": "8 Plus",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 89,
+    "price": 890.0
+  },
+  {
+    "model": "8 Plus",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 89,
+    "price": 990.0
+  },
+  {
+    "model": "X",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 100,
+    "price": 890.0
+  },
+  {
+    "model": "X",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 86,
+    "price": 990.0
+  },
+  {
+    "model": "XR",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 91,
+    "price": 1290.0
+  },
+  {
+    "model": "XR",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 100,
+    "price": 1490.0
+  },
+  {
+    "model": "11",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 93,
+    "price": 1400.0
+  },
+  {
+    "model": "11",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 88,
+    "price": 1990.0
+  },
+  {
+    "model": "11",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 94,
+    "price": 1649.0
+  },
+  {
+    "model": "11 Pro",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 88,
+    "price": 1790.0
+  },
+  {
+    "model": "11 Pro",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 90,
+    "price": 2090.0
+  },
+  {
+    "model": "11 Pro Max",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 99,
+    "price": 2190.0
+  },
+  {
+    "model": "11 Pro Max",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 93,
+    "price": 2390.0
+  },
+  {
+    "model": "12",
+    "condition": "seminovo",
+    "storage": 64,
+    "battery": 97,
+    "price": 1790.0
+  },
+  {
+    "model": "12",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 94,
+    "price": 2390.0
+  },
+  {
+    "model": "12",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 100,
+    "price": 1990.0
+  },
+  {
+    "model": "12 Pro",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 100,
+    "price": 2349.0
+  },
+  {
+    "model": "12 Pro",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 95,
+    "price": 2149.0
+  },
+  {
+    "model": "12 Pro Max",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 85,
+    "price": 2849.0
+  },
+  {
+    "model": "12 Pro Max",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 97,
+    "price": 2590.0
+  },
+  {
+    "model": "13",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 90,
+    "price": 2690.0
+  },
+  {
+    "model": "13",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 88,
+    "price": 2290.0
+  },
+  {
+    "model": "13 Pro",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 85,
+    "price": 2990.0
+  },
+  {
+    "model": "13 Pro",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 88,
+    "price": 2749.0
+  },
+  {
+    "model": "13 Pro Max",
+    "condition": "seminovo",
+    "storage": 512,
+    "battery": 95,
+    "price": 3790.0
+  },
+  {
+    "model": "13 Pro Max",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 86,
+    "price": 3549.0
+  },
+  {
+    "model": "13 Pro Max",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 90,
+    "price": 3190.0
+  },
+  {
+    "model": "14",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 97,
+    "price": 2590.0
+  },
+  {
+    "model": "14 Pro",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 96,
+    "price": 3590.0
+  },
+  {
+    "model": "14 Pro",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 86,
+    "price": 3390.0
+  },
+  {
+    "model": "14 Pro Max",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 97,
+    "price": 4190.0
+  },
+  {
+    "model": "14 Pro Max",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 86,
+    "price": 3949.0
+  },
+  {
+    "model": "15",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 85,
+    "price": 3390.0
+  },
+  {
+    "model": "15 Pro",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 98,
+    "price": 4549.0
+  },
+  {
+    "model": "15 Pro",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 85,
+    "price": 4390.0
+  },
+  {
+    "model": "15 Pro Max",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 86,
+    "price": 4990.0
+  },
+  {
+    "model": "16",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 95,
+    "price": 4590.0
+  },
+  {
+    "model": "16 Pro",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 90,
+    "price": 5790.0
+  },
+  {
+    "model": "16 Pro",
+    "condition": "seminovo",
+    "storage": 128,
+    "battery": 86,
+    "price": 5390.0
+  },
+  {
+    "model": "16 Pro Max",
+    "condition": "seminovo",
+    "storage": 256,
+    "battery": 95,
+    "price": 6490.0
+  },
+  {
+    "model": "13",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 4390.0
+  },
+  {
+    "model": "13",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 2890.0
+  },
+  {
+    "model": "14",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 3449.0
+  },
+  {
+    "model": "15",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 5190.0
+  },
+  {
+    "model": "15",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 4290.0
+  },
+  {
+    "model": "16",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 5490.0
+  },
+  {
+    "model": "16",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 4790.0
+  },
+  {
+    "model": "16 Plus",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 6290.0
+  },
+  {
+    "model": "16 Plus",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 5590.0
+  },
+  {
+    "model": "16 Pro",
+    "condition": "novo",
+    "storage": 512,
+    "battery": 100,
+    "price": 7990.0
+  },
+  {
+    "model": "16 Pro",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 6590.0
+  },
+  {
+    "model": "16 Pro",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 5690.0
+  },
+  {
+    "model": "16 Pro Max",
+    "condition": "novo",
+    "storage": 1024,
+    "battery": 100,
+    "price": 9490.0
+  },
+  {
+    "model": "16 Pro Max",
+    "condition": "novo",
+    "storage": 512,
+    "battery": 100,
+    "price": 8490.0
+  },
+  {
+    "model": "16 Pro Max",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 6690.0
+  },
+  {
+    "model": "16e",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 4690.0
+  },
+  {
+    "model": "16e",
+    "condition": "novo",
+    "storage": 128,
+    "battery": 100,
+    "price": 3990.0
+  },
+  {
+    "model": "Air",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 5690.0
+  },
+  {
+    "model": "Air",
+    "condition": "novo",
+    "storage": 512,
+    "battery": 100,
+    "price": 6790.0
+  },
+  {
+    "model": "17",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 5990.0
+  },
+  {
+    "model": "17",
+    "condition": "novo",
+    "storage": 512,
+    "battery": 100,
+    "price": 7490.0
+  },
+  {
+    "model": "17 Pro",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 7490.0
+  },
+  {
+    "model": "17 Pro",
+    "condition": "novo",
+    "storage": 512,
+    "battery": 100,
+    "price": 9490.0
+  },
+  {
+    "model": "17 Pro Max",
+    "condition": "novo",
+    "storage": 256,
+    "battery": 100,
+    "price": 8490.0
+  },
+  {
+    "model": "17 Pro Max",
+    "condition": "novo",
+    "storage": 512,
+    "battery": 100,
+    "price": 10490.0
+  },
+  {
+    "model": "17 Pro Max",
+    "condition": "novo",
+    "storage": 1024,
+    "battery": 100,
+    "price": 12490.0
+  }
+]

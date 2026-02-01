@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>Tabela de Parcelamento</title>
+  <style>
+    :root{
+      --brand:#0F2D56;
+      --brand-strong:#0A1F3D;
+      --ink:#0B0F19;
+      --muted:#6B7280;
+      --line:#E5E7EB;
+      --bg:#FFFFFF;
+      --chip:#EAF1FF;
+      --badge:#2F3541;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0; padding:24px; background:#F7F8FA; color:var(--ink);
+      font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      text-rendering:optimizeLegibility;
+    }
+
+    .card{
+      position:relative; max-width:720px; margin:0 auto; background:var(--bg);
+      border:1px solid var(--line); border-radius:16px; box-shadow:0 2px 12px rgba(0,0,0,.04);
+      overflow:hidden;
+    }
+
+    /* Topo */
+    .top{ padding:20px 20px 8px; }
+    .title-row{ display:flex; flex-wrap:wrap; align-items:baseline; gap:10px 12px; }
+    .title{ font-weight:600; letter-spacing:.2px; font-size:14px; color:var(--ink); }
+    .title small{ font-weight:500; color:var(--muted); }
+    .amount-inline{
+      background:var(--chip); color:var(--brand);
+      padding:8px 12px; border-radius:10px; font-size:16px; font-weight:700;
+      border:1px solid rgba(15,45,86,.12);
+    }
+
+    /* Meta */
+    .meta{
+      padding:0 20px 16px; color:var(--muted); font-size:12px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .channel-badge{
+      background:var(--badge); color:#fff; border:1px solid rgba(255,255,255,.08);
+      padding:6px 10px; border-radius:9999px; font-size:11.5px; font-weight:700; letter-spacing:.3px;
+      text-transform:uppercase; white-space:nowrap;
+    }
+
+    /* Tabela */
+    .table-wrap{ overflow-x:auto; border-top:1px solid var(--line); }
+    table{ width:100%; border-collapse:separate; border-spacing:0; min-width:520px; }
+    caption{ caption-side:top; }
+    .sr-only{
+      position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+      clip:rect(0 0 0 0); white-space:nowrap; border:0;
+    }
+
+    thead th{
+      background:var(--brand); color:#fff; text-align:left; font-weight:600; font-size:13px; padding:12px 14px;
+    }
+    thead th:nth-child(2), thead th:nth-child(3){ text-align:center; }
+    thead th:first-child{ width:14%; }
+
+    tbody td{
+      padding:12px 14px; font-size:14px; border-bottom:1px solid var(--line); background:#fff;
+    }
+    tbody td:first-child{ font-weight:700; font-size:15px; }
+    tbody td.num{ text-align:right; font-variant-numeric:tabular-nums; }
+    tbody td:nth-child(2), tbody td:nth-child(3){ text-align:center; }
+
+    /* Destaque da 2ª coluna (valor da parcela) */
+    tbody td:nth-child(2){
+      background:var(--brand-strong);
+      color:#fff;
+      font-weight:700;
+      border-bottom-color:rgba(255,255,255,.18);
+    }
+
+    /* Responsivo */
+    @media (max-width:560px){
+      .title-row{ gap:6px 8px; }
+      .amount-inline{ font-size:15px; }
+      .meta{ font-size:11.5px; }
+      .channel-badge{ font-size:11px; }
+    }
+
+    /* Ribbon opcional */
+    .ribbon{
+      position:absolute; left:0; top:50%; transform:translateY(-50%);
+      writing-mode:vertical-rl; text-orientation:mixed; background:#2F3541; color:#fff; letter-spacing:.4px;
+      padding:10px 8px; border-top-right-radius:10px; border-bottom-right-radius:10px; font-size:12px; font-weight:600; opacity:.85;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="region" aria-label="Tabela de parcelamento">
+    <!-- Opcional: <div class="ribbon">MÁQUINA</div> -->
+
+    <header class="top">
+      <div class="title-row">
+        <div class="title">Valor da venda <small>(loja recebe)</small></div>
+        <div class="amount-inline" id="valor-venda">{{SALE_AMOUNT}}</div>
+      </div>
+    </header>
+
+    <div class="meta">
+      <div>Gerado em <time id="timestamp" datetime="{{TIMESTAMP_ISO}}">{{TIMESTAMP_LABEL}}</time></div>
+      <div class="channel-badge" id="channel-badge" aria-live="polite">{{CHANNEL_BADGE}}</div>
+    </div>
+
+    <div class="table-wrap">
+      <table aria-describedby="valor-venda">
+        <caption class="sr-only">Tabela de parcelas: número, valor por parcela e total pago pelo cliente</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nº de parcelas</th>
+            <th scope="col">Valor da parcela</th>
+            <th scope="col">Total (cliente paga)</th>
+          </tr>
+        </thead>
+        <tbody id="linhas">
+{{TABLE_ROWS}}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      var t = document.getElementById('timestamp');
+      if(t && (!t.textContent || !t.textContent.trim())){
+        var f = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
+        var now = new Date();
+        t.textContent = f.format(now);
+        try { t.setAttribute('datetime', now.toISOString()); } catch(e){}
+      }
+    })();
+  </script>
+</body>
+</html>
+
